@@ -1,3 +1,5 @@
+This mod adds a small command '\getfluids' which allows you to retrieve some info about all the available fluids ingame.
+
 Below you can find a list of possible config options for your new converter. The options with a * MUST be defined.
 
 ## groupId *
