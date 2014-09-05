@@ -1,4 +1,4 @@
-This mod adds a small command '\getfluids' which allows you to retrieve some info about all the available fluids ingame.
+This mod adds a small command '\getfluids' which allows you to retrieve some info about all the available fluids ingame. Note that this command is only usable client-side.
 
 Below you can find a list of possible config options for your new converter. The options with a * MUST be defined.
 
