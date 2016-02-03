@@ -40,4 +40,4 @@ iron_ingot  _ iron_ingot
 ```
 With '_' an empty space and 'X' being every possible fluid container for all the fluids in the given fluid group.
 
-Note that independent of this value, you can still define a custom recipe for a fluid converter (TODO: add link to page).
+Note that independent of this value, you can still define a [custom recipe for a fluid converter](https://github.com/CyclopsMC/FluidConverters/wiki/Custom-Fluid-Converter-Recipe-(MC-1.8))
